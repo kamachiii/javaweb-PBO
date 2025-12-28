@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.kamachi.webtest.javaweb"},{"l":"com.kamachi.webtest.javaweb.resources"},{"l":"dao"},{"l":"model"},{"l":"util"}];updateSearchResults();

@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.kamachi.webtest.javaweb.resources","l":"JakartaEE10Resource"},{"p":"com.kamachi.webtest.javaweb","l":"JakartaRestConfiguration"},{"p":"model","l":"Jenis"},{"p":"dao","l":"JenisDAO"},{"p":"util","l":"KoneksiDB"},{"p":"model","l":"Produk"},{"p":"dao","l":"ProdukDAO"}];updateSearchResults();

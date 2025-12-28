@@ -1,0 +1,7 @@
+dao\JenisDAO.class
+model\Jenis.class
+model\Produk.class
+util\KoneksiDB.class
+dao\ProdukDAO.class
+com\kamachi\webtest\javaweb\JakartaRestConfiguration.class
+com\kamachi\webtest\javaweb\resources\JakartaEE10Resource.class
